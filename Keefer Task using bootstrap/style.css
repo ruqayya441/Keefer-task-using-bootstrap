@@ -1,0 +1,240 @@
+/* Custom Global Variables matching Keefer Design Palette */
+:root {
+    --brand-dark-red: #8B1E1E;
+    --brand-bright-red: #A31D1D;
+    --brand-gradient-start: #A62121;
+    --brand-gradient-end: #751212;
+    --text-gray: #555555;
+    --bg-light: #F4F4F4;
+    --border-gray: #D0D0D0;
+}
+
+body {
+    background-color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    color: var(--text-gray);
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Widescreen fluid viewport containment system */
+.wrapper-full-screen {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* Header UI Elements */
+.logo-img {
+    max-height: 85px;
+}
+.header-contact .phone-number {
+    font-size: calc(24px + 1vw);
+    line-height: 1;
+    color: #222222 !important;
+}
+.small-text {
+    letter-spacing: 0.5px;
+}
+
+/* Custom Navigation Engine */
+.main-nav {
+    background: #942121 url('images/menu_bg.gif') repeat-x bottom left;
+    border-top: 3px solid var(--brand-gradient-end);
+}
+.main-nav .nav-link {
+    color: #FFFFFF !important;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 15px 24px !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+.main-nav .nav-item:first-child {
+    background-color: rgba(0, 0, 0, 0.15);
+}
+.main-nav .nav-link:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* Core Layout Row Container Background color */
+.bg-light-gray {
+    background-color: #ECECEC;
+}
+.bg-light-gray .row {
+    align-items: stretch; /* Form aur image ki container row height equal rakhega */
+}
+
+/* Hero Section Media Frame */
+.hero-banner {
+    height: 100%;
+    min-height: 380px; /* Thoda bara kiya taaki pure road frame ko breathability mile */
+    border: 3px solid #FFFFFF;
+    overflow: hidden;
+}
+
+/* --- Consultation Form Element Framework (Balanced for image_8b71d7.png) --- */
+.lead-form {
+    background: #D8D8D8 url('images/form_bg.jpg') no-repeat top center;
+    background-size: 100% 100%; /* Pure stretch control bina bottom gap ke */
+    border: 1px solid #AFAFAF;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%; /* Spans 100% left image height */
+}
+
+.questions-badge {
+    background-color: #901111;
+    font-size: 15px;
+    padding: 4px 10px;
+    letter-spacing: 0.5px;
+    margin-left: -12px !important; 
+}
+
+.form-title-right {
+    line-height: 1.1;
+}
+.form-title-right .title-have-a {
+    font-size: 14px;
+    color: #222222;
+}
+.form-title-right .title-q {
+    color: #0E3A60; 
+    font-size: 17px;
+}
+.form-title-right .title-sub {
+    font-size: 13px;
+    font-weight: bold;
+    color: #222222;
+}
+
+.form-instruction-text {
+    font-size: 11px;
+    line-height: 1.4;
+    color: #333333 !important;
+}
+.phone-highlight {
+    color: #111111;
+}
+
+.form-label-custom {
+    font-size: 11px;
+    font-weight: bold;
+    color: #444444;
+}
+
+.form-input-flat {
+    height: 26px; /* Field height perfectly balanced as per image_8b71d7.png */
+    padding: 2px 6px;
+    font-size: 12px;
+    border: 1px solid #A0A0A0;
+    border-radius: 0px !important;
+    background-color: #FFFFFF;
+}
+
+.text-area-custom {
+    height: 75px; /* Textarea area scaled up safely */
+    resize: none;
+}
+
+/* Precision Tilted Layer Position Engine for the Stamp */
+.form-fields-wrapper {
+    position: relative;
+}
+.stamp-overlay-tilted {
+    position: absolute;
+    width: 145px;
+    right: 25px;
+    top: 15px;
+    z-index: 10;
+    transform: rotate(11deg); 
+    opacity: 0.95;
+    pointer-events: none;
+}
+
+.privacy-note-italic {
+    font-style: italic;
+    font-size: 11px;
+    color: #666666;
+}
+
+/* Button & Action Components */
+.btn-red-gradient {
+    background: linear-gradient(to bottom, #B51A1A, #7A0A0A);
+    color: #FFFFFF !important;
+    border: 1px solid #5A0505;
+    font-size: 12px;
+    border-radius: 2px;
+    font-weight: bold;
+    text-shadow: 1px 1px 1px rgba(0,0,0,0.5);
+    box-shadow: inset 0px 1px 0px rgba(255,255,255,0.2);
+}
+.btn-red-gradient:hover {
+    background: linear-gradient(to bottom, #C92222, #8A0F0F);
+}
+.btn-arrow {
+    width: 6px;
+    height: 9px;
+    margin-bottom: 1px;
+}
+.btn-xs {
+    padding: 4px 12px;
+    font-size: 11px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Grid Borders and Layout Separators */
+.border-end-custom {
+    border-right: 1px solid var(--border-gray);
+}
+@media (max-width: 767.98px) {
+    .border-end-custom {
+        border-right: none;
+        border-bottom: 1px solid var(--border-gray);
+        padding-bottom: 20px;
+    }
+}
+.small-h5 {
+    font-size: 14px;
+}
+
+/* Left Sidebar Navigation Options */
+.sidebar-btn {
+    background: #9E9E9E url('images/pra_bg_red.gif') no-repeat left center;
+    color: white !important;
+    text-align: left;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 12px 15px;
+    border-radius: 3px;
+    border-bottom: 3px solid #7C7C7C;
+}
+.sidebar-btn:hover {
+    background-color: #8C8C8C;
+}
+.btn-subtext {
+    font-size: 9px;
+    color: #E2E2E2;
+}
+
+.border-bottom-dark {
+    border-bottom: 2px solid #555555;
+}
+.custom-menu-placeholder {
+    border: 2px dashed #D0D0D0;
+    color: #CDCDCD !important;
+    font-size: 24px;
+}
+
+/* Text & Right Column Blocks typography layout definitions */
+.content-text p {
+    text-align: justify;
+    margin-bottom: 1.5rem;
+}
+.right-sidebar h6 {
+    font-size: 14px;
+}
+.line-footer {
+    border-top: 1px solid var(--border-gray);
+}
